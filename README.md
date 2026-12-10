@@ -93,36 +93,15 @@ Modern teknolojileri keşfetmeyi, farklı fikirler üzerinde deneyler yapmayı v
 
 <div align="center">
 
-<a href="https://github.com/Kahoera?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20My%20Repositories-2455A4?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/kahoera?tab=repositories">
+  <img
+    src="./assets/featured-projects.svg"
+    width="100%"
+    alt="Kahoera Featured Projects"
+  />
 </a>
 
 </div>
-
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">✨ Project One</h3>
-<p align="center">
-A creative project built to bring an idea to life.
-<br/>
-<a href="https://github.com/Kahoera">
-<img src="https://img.shields.io/badge/View%20Project-2455A4?style=flat-square&logo=github&logoColor=white"/>
-</a>
-</p>
-</td>
-<td width="50%">
-<h3 align="center">⚡ Project Two</h3>
-<p align="center">
-An experimental project exploring modern technologies.
-<br/>
-<a href="https://github.com/Kahoera">
-<img src="https://img.shields.io/badge/View%20Project-2455A4?style=flat-square&logo=github&logoColor=white"/>
-</a>
-</p>
-</td>
-</tr>
-</table>
 
 ---
 
