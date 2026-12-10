@@ -1,6 +1,6 @@
 import { mkdir, writeFile } from "node:fs/promises";
 
-const username = process.env.GITHUB_USERNAME || "mufiijs";
+const username = process.env.GITHUB_USERNAME || "kahoera";
 const count = Math.max(1, Math.min(3, Number(process.env.PROJECT_COUNT || 3)));
 const token = process.env.GITHUB_TOKEN;
 
