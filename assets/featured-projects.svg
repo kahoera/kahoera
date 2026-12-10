@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">kahoera — Featured Projects</title>
+  <desc id="desc">Top 3 public repositories sorted by stars, generated from the GitHub API.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1B3D"/>
+      <stop offset="55%" stop-color="#102849"/>
+      <stop offset="100%" stop-color="#0B1426"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#2455A4" stop-opacity=".42"/>
+      <stop offset="100%" stop-color="#2455A4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="440" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="440" rx="24" fill="url(#glow)"/>
+  <circle cx="1120" cy="62" r="100" fill="#38BDF8" opacity=".035"/>
+  <circle cx="1080" cy="60" r="65" fill="none" stroke="#38BDF8" opacity=".12"/>
+  <text x="40" y="48" fill="#38BDF8" font-size="12" font-family="Segoe UI, Arial, sans-serif" font-weight="700" letter-spacing="3">MUFIIJS  /  OPEN-SOURCE WORK</text>
+  <text x="40" y="91" fill="#FFFFFF" font-size="31" font-family="Segoe UI, Arial, sans-serif" font-weight="750">Featured Projects</text>
+  <text x="40" y="119" fill="#9FB4CE" font-size="13" font-family="Segoe UI, Arial, sans-serif">A selection of my most-starred public repositories.</text>
+  <text x="1160" y="48" text-anchor="end" fill="#8EA9C9" font-size="11" font-family="Segoe UI, Arial, sans-serif" letter-spacing="1.5">AUTO-UPDATED VIA GITHUB API</text>
+  <text x="600" y="260" text-anchor="middle" fill="#A9BCD5" font-size="18" font-family="Segoe UI, Arial, sans-serif">No public repositories found.</text>
+  <text x="40" y="426" fill="#6F89A8" font-size="10" font-family="Segoe UI, Arial, sans-serif">github.com/kahoera</text>
+  <text x="1160" y="426" text-anchor="end" fill="#6F89A8" font-size="10" font-family="Segoe UI, Arial, sans-serif">SORTED BY STARS · TOP 3</text>
+</svg>
