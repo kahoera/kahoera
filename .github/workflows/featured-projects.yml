@@ -1,4 +1,3 @@
-
 name: Update Featured Projects
 
 on:
@@ -6,6 +5,8 @@ on:
     - cron: "17 3 * * *"
   workflow_dispatch:
   push:
+    branches:
+      - main
     paths:
       - "scripts/generate-featured-projects.mjs"
       - ".github/workflows/featured-projects.yml"
@@ -20,6 +21,7 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     steps:
       - name: Checkout repository
@@ -30,10 +32,10 @@ jobs:
         with:
           node-version: 24
 
-      - name: Generate SVG from GitHub API
+      - name: Generate public project cards
         run: node scripts/generate-featured-projects.mjs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: \${{ github.token }}
           GITHUB_USERNAME: kahoera
           PROJECT_COUNT: "3"
 
@@ -47,6 +49,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Featured projects are already up to date."
           else
-            git commit -m "chore: update featured projects"
+            git commit -m "chore: refresh featured projects"
             git push
           fi
