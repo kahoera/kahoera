@@ -35,7 +35,7 @@ jobs:
       - name: Generate public project cards
         run: node scripts/generate-featured-projects.mjs
         env:
-          GITHUB_TOKEN: \${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
           GITHUB_USERNAME: kahoera
           PROJECT_COUNT: "3"
 
