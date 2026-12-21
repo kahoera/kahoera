@@ -93,13 +93,19 @@ Modern teknolojileri keşfetmeyi, farklı fikirler üzerinde deneyler yapmayı v
 
 <div align="center">
 
+<p>
+  <sub>En çok yıldız alan herkese açık projelerim · Her gün otomatik güncellenir</sub>
+</p>
+
 <a href="https://github.com/kahoera?tab=repositories">
   <img
     src="./assets/featured-projects.svg"
     width="100%"
-    alt="Kahoera Featured Projects"
+    alt="Kahoera's three most-starred public GitHub projects"
   />
 </a>
+
+<sub>Only public repositories are displayed. Private project details are never exposed.</sub>
 
 </div>
 
