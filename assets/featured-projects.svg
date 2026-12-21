@@ -21,25 +21,7 @@
   <text x="40" y="91" fill="#FFFFFF" font-size="31" font-family="Segoe UI, Arial, sans-serif" font-weight="750">Featured Projects</text>
   <text x="40" y="119" fill="#9FB4CE" font-size="13" font-family="Segoe UI, Arial, sans-serif">A selection of my most-starred public repositories.</text>
   <text x="1160" y="48" text-anchor="end" fill="#8EA9C9" font-size="11" font-family="Segoe UI, Arial, sans-serif" letter-spacing="1.5">AUTO-UPDATED VIA GITHUB API</text>
-  
-    <g transform="translate(40,142)">
-      <rect width="360" height="258" rx="18" fill="#101D33" stroke="#24466F" stroke-width="1.2"/>
-      <rect x="0" y="0" width="4" height="258" rx="2" fill="#38BDF8"/>
-      <text x="24" y="34" fill="#6F91B8" font-size="12" font-family="Segoe UI, Arial, sans-serif" font-weight="700" letter-spacing="2">01 / SELECTED REPOSITORY</text>
-      <text x="24" y="78" fill="#F4F8FF" font-size="23" font-family="Segoe UI, Arial, sans-serif" font-weight="700">kaho-devkit</text>
-      <text x="24" y="116" fill="#A9BCD5" font-size="13" font-family="Segoe UI, Arial, sans-serif">A free, open-source developer toolkit featuring JSO…</text>
-      <rect x="24" y="145" width="112" height="27" rx="13.5" fill="#172D4B" stroke="#294F79"/>
-      <circle cx="38" cy="158.5" r="4" fill="#F1E05A"/>
-      <text x="50" y="163" fill="#D8E7F8" font-size="12" font-family="Segoe UI, Arial, sans-serif">JavaScript</text>
-      <line x1="24" y1="195" x2="336" y2="195" stroke="#24415F"/>
-      <text x="24" y="226" fill="#F5C96A" font-size="14" font-family="Segoe UI, Arial, sans-serif">★</text>
-      <text x="44" y="226" fill="#C4D3E5" font-size="13" font-family="Segoe UI, Arial, sans-serif">0 stars</text>
-      <text x="175" y="226" fill="#38BDF8" font-size="14" font-family="Segoe UI, Arial, sans-serif">⑂</text>
-      <text x="195" y="226" fill="#C4D3E5" font-size="13" font-family="Segoe UI, Arial, sans-serif">0 forks</text>
-      <a href="https://github.com/kahoera/kaho-devkit">
-        <rect x="0" y="0" width="360" height="258" rx="18" fill="transparent"/>
-      </a>
-    </g>
+  <text x="600" y="260" text-anchor="middle" fill="#A9BCD5" font-size="18" font-family="Segoe UI, Arial, sans-serif">No public repositories found.</text>
   <text x="40" y="426" fill="#6F89A8" font-size="10" font-family="Segoe UI, Arial, sans-serif">github.com/kahoera</text>
   <text x="1160" y="426" text-anchor="end" fill="#6F89A8" font-size="10" font-family="Segoe UI, Arial, sans-serif">SORTED BY STARS · TOP 3</text>
 </svg>
