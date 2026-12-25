@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
   <title id="title">Kahoera — Featured Projects</title>
-  <desc id="desc">No eligible public repositories are available yet.</desc>
+  <desc id="desc">Top 1 public repositories sorted by stars.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0B1730"/>
@@ -28,16 +28,24 @@
   <rect x="1000" y="29" width="160" height="31" rx="15.5" fill="#122B48" stroke="#28547D"/>
   <circle cx="1018" cy="44.5" r="4" fill="#38BDF8"/>
   <text x="1030" y="49" fill="#AFC9E2" font-size="10" font-family="Segoe UI, Arial, sans-serif" font-weight="700" letter-spacing="1">DAILY SYNC</text>
-<g transform="translate(40,148)">
-<rect width="1120" height="248" rx="20" fill="#101D33" stroke="#29496F" stroke-width="1.2"/>
-<circle cx="560" cy="65" r="27" fill="#173454" stroke="#2A5D8C" stroke-width="1.2"/>
-<path d="M549 58 h22 a4 4 0 0 1 4 4 v14 h-30 v-14 a4 4 0 0 1 4-4 Z" fill="none" stroke="#75C9F4" stroke-width="1.8" stroke-linejoin="round"/>
-<path d="M555 53 h10 M560 53 v5" stroke="#75C9F4" stroke-width="1.8" stroke-linecap="round"/>
-<text x="560" y="125" text-anchor="middle" fill="#F4F8FF" font-size="23" font-family="Segoe UI, Arial, sans-serif" font-weight="700">No public projects to showcase yet</text>
-<text x="560" y="155" text-anchor="middle" fill="#AFC0D5" font-size="13" font-family="Segoe UI, Arial, sans-serif">Projects are discovered automatically and ranked by stars.</text>
-<text x="560" y="179" text-anchor="middle" fill="#8EA9C9" font-size="12" font-family="Segoe UI, Arial, sans-serif">Bir projeyi herkese açık yaptığında burada otomatik olarak görünecek.</text>
-<rect x="420" y="198" width="280" height="27" rx="13.5" fill="#172D49" stroke="#2B4B70"/>
-<text x="560" y="216" text-anchor="middle" fill="#80C9F2" font-size="10" font-family="Segoe UI, Arial, sans-serif" font-weight="700" letter-spacing="1.2">PUBLIC REPOSITORIES ONLY</text>
+<g transform="translate(420,148)">
+<rect width="360" height="248" rx="20" fill="#101D33" stroke="#29496F" stroke-width="1.2"/>
+<path d="M20 1 H340" stroke="#38BDF8" stroke-opacity=".22" stroke-width="1"/>
+<rect x="0" y="20" width="4" height="54" rx="2" fill="#38BDF8"/>
+<text x="24" y="35" fill="#78A9D8" font-size="11" font-family="Segoe UI, Arial, sans-serif" font-weight="700" letter-spacing="1.8">PROJECT 01</text>
+<text x="336" y="35" text-anchor="end" fill="#6684A8" font-size="10" font-family="Segoe UI, Arial, sans-serif" letter-spacing="1">PUBLIC REPOSITORY</text>
+<text x="24" y="79" fill="#F4F8FF" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Kaho-Game-API</text>
+<text x="24" y="113" fill="#AFC0D5" font-size="12.5" font-family="Segoe UI, Arial, sans-serif">A project built with curiosity,</text>
+<text x="24" y="133" fill="#AFC0D5" font-size="12.5" font-family="Segoe UI, Arial, sans-serif">creativity, and code. creativity, and cod…</text>
+<rect x="24" y="154" width="119" height="27" rx="13.5" fill="#172D49" stroke="#2B4B70"/>
+<circle cx="39" cy="167.5" r="4" fill="#3178C6"/>
+<text x="51" y="172" fill="#DCE8F6" font-size="11.5" font-family="Segoe UI, Arial, sans-serif">TypeScript</text>
+<line x1="24" y1="198" x2="336" y2="198" stroke="#29415F" stroke-width="1"/>
+<text x="24" y="226" fill="#F5C96A" font-size="15" font-family="Segoe UI, Arial, sans-serif">★</text>
+<text x="44" y="226" fill="#D4DFED" font-size="12" font-family="Segoe UI, Arial, sans-serif">0 stars</text>
+<text x="158" y="226" fill="#38BDF8" font-size="14" font-family="Segoe UI, Arial, sans-serif">⑂</text>
+<text x="178" y="226" fill="#D4DFED" font-size="12" font-family="Segoe UI, Arial, sans-serif">0 forks</text>
+<text x="336" y="226" text-anchor="end" fill="#708EAE" font-size="9.5" font-family="Segoe UI, Arial, sans-serif">UPDATED 2026-12-24</text>
 </g>
   <text x="40" y="423" fill="#708EAE" font-size="10" font-family="Segoe UI, Arial, sans-serif">github.com/kahoera</text>
   <text x="1160" y="423" text-anchor="end" fill="#708EAE" font-size="10" font-family="Segoe UI, Arial, sans-serif" letter-spacing="1">PUBLIC REPOSITORIES  ·  SORTED BY STARS</text>
